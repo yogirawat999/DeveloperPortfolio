@@ -1,13 +1,16 @@
-# Developer Portfolio
+# Developer Portfolio — Yogi Rawat
 
-My Computer Science fundamentals capstone portfolio.
+Computer Science fundamentals capstone portfolio.
 
 ## Sections
-- [Linux](Linux/)
-- [Shell Scripts](ShellScripts/)
-- [API](API/)
-- [Portfolio](Portfolio/)
+
+- [Linux system profile and command outputs](Linux/)
+- [Bash automation scripts](ShellScripts/)
+- [API interaction](API/)
+- [Resume and learning roadmap](Portfolio/)
+- [Screenshots](Screenshots/)
 
 ## Profiles
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_URL
+
+- GitHub: https://github.com/yogirawat999
+- LinkedIn: www.linkedin.com/in/yogi-rawat-054594432
