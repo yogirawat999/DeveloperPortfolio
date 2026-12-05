@@ -1,0 +1,22 @@
+======================================
+System Information Report
+Name: Yogi Rawat
+Roll number: 2601730148
+Date: Sat Dec  5 15:45:54 UTC 2026
+======================================
+
+CPU:
+Model: 13th Gen Intel(R) Core(TM) i5-13450HX
+Physical cores: 8
+Logical CPUs: 16
+
+Memory:
+Total: 7.6Gi | Used: 578Mi | Available: 7.0Gi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+  15048 bash             5.8
+  14980 wsl-pro-service  0.0
+     85 systemd-udevd    0.0
+
+Report generated successfully.
