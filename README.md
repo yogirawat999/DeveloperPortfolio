@@ -1,60 +1,13 @@
-\# YOGI RAWAT — Developer Portfolio
+# Developer Portfolio
 
+My Computer Science fundamentals capstone portfolio.
 
+## Sections
+- [Linux](Linux/)
+- [Shell Scripts](ShellScripts/)
+- [API](API/)
+- [Portfolio](Portfolio/)
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
-
-
-
-\---
-
-
-
-\## Repository Index
-
-
-
-| Repository | Description | Tech Stack | Status |
-
-|------------|-------------|------------|--------|
-
-| \[cse103-lab-LAB3](https://github.com/yogirawat999/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-
-| \[developer-portfolio](https://github.com/yogirawat999/developer-portfolio) | This portfolio index | Markdown | Active |
-
-
-
-\---
-
-
-
-\## Current Skills
-
-
-
-\- Python: 50%
-
-\- Linux / Bash: 40%
-
-\- Git / GitHub: 50%
-
-
-
-\---
-
-
-
-\## Learning Roadmap
-
-
-
-See \[LEARNING\_ROADMAP.md](./LEARNING\_ROADMAP.md) for my 6-semester plan.
-
-
-
-\## Progress Tracker
-
-
-
-See \[PROGRESS.md](./PROGRESS.md) for coding platform progress.
-
+## Profiles
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: YOUR_LINKEDIN_URL
